@@ -1,0 +1,72 @@
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: 20px;
+  padding-bottom: 30px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+nav h1 {
+  text-align: center;
+  margin: 0;
+}
+
+.container {
+  text-align: center;
+  padding: 2rem;
+}
+
+.buttons-container {
+  margin-top: 2rem;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.link_button {
+  margin-top: 5px;
+  padding: 0.7rem 3rem;
+  border: none;
+  border-radius: 15px;
+  color: #212121;
+  background-color: #ffffff;
+  font-weight: 1000;
+  font-size: 12px;
+  cursor: pointer;
+  transition: all 250ms;
+}
+.link_button:hover {
+  transform: scale(1.1);
+  background-color: #f0f0f0;
+}
+
+.img_movie {
+  width: 20%;
+  margin: 0 40%;
+  border-radius: 1rem;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.movie-desc {
+  text-align: justify;
+  line-height: 1.6;
+}
+.descricao {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin: 2rem 30%;
+}
+.descricao h4 {
+  font-size: 24px;
+  margin-bottom: 1rem;
+}
+.descricao p {
+  text-indent: 30px;
+}
+
+.status-msg {
+  text-align: center;
+  margin-top: 4rem;
+  font-size: 1.2rem;
+}
