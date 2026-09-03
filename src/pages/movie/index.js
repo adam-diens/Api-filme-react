@@ -72,9 +72,9 @@ const Movie = () => {
 
     return (
         <div>
-            <nav>
+            <section className="movie-detail-hero">
                 <h1>Detalhes do Filme</h1>
-            </nav>
+            </section>
             <img
                 className="img_movie"
                 src={`${imagePath}${movie.poster_path}`}

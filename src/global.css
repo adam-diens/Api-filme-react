@@ -1,21 +1,37 @@
-@import url('https://fonts.googleapis.com/css2?family=League+Spartan:wght@400;700;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap');
+
+:root {
+    --bg: #08090d;
+    --surface: rgba(20, 23, 31, 0.82);
+    --surface-strong: #171b25;
+    --line: rgba(255, 255, 255, 0.09);
+    --text: #f5f7fb;
+    --muted: #a5adbd;
+    --purple: #8b5cf6;
+    --purple-light: #b99cff;
+    --pink: #ec4899;
+}
 
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: 'League Spartan', sans-serif;
+    font-family: 'DM Sans', sans-serif;
 }
 
 body {
-    background-color: #111111;
-    color: white;
-    -ms-overflow-style: none;
-    scrollbar-width: none;
+    min-height: 100vh;
+    background: radial-gradient(circle at 78% -10%, rgba(139, 92, 246, 0.22), transparent 30rem), var(--bg);
+    color: var(--text);
+    overflow-x: hidden;
 }
 
-::-webkit-scrollbar {
-    display: none;
+::-webkit-scrollbar { width: 9px; }
+::-webkit-scrollbar-thumb { background: #3a4050; border-radius: 10px; }
+
+h1, h2, h3, h4 {
+    font-family: 'Outfit', sans-serif;
+    letter-spacing: -0.025em;
 }
 
 a {

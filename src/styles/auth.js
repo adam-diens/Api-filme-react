@@ -3,21 +3,24 @@ import styled from "styled-components";
 export const Container = styled.div`
     display: flex;
     justify-content: center;
-    padding: 4rem 2rem;
+    min-height: calc(100vh - 76px);
+    padding: 7rem 2rem;
+    background: radial-gradient(circle at center, rgba(139, 92, 246, 0.17), transparent 28rem);
 `;
 
 export const Form = styled.form`
     width: 100%;
     max-width: 380px;
-    background-color: #1a1a1a;
-    border: 1px solid #2a2a2a;
-    border-radius: 1rem;
-    padding: 2.5rem 2rem;
+    background: rgba(23, 27, 37, 0.8);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    padding: 2.75rem 2.25rem;
+    box-shadow: 0 24px 70px rgba(0, 0, 0, 0.35);
 `;
 
 export const Title = styled.h1`
     text-align: center;
-    font-size: 1.6rem;
+    font-size: 2rem;
     margin-bottom: 2rem;
 `;
 
@@ -36,14 +39,15 @@ export const Input = styled.input`
     width: 100%;
     padding: 0.7rem 1rem;
     border-radius: 10px;
-    border: 1px solid #333;
-    background-color: #111;
+    border: 1px solid var(--line);
+    background-color: rgba(0, 0, 0, 0.22);
     color: #fff;
     font-size: 1rem;
     outline: none;
 
     &:focus {
-        border-color: #764ba2;
+        border-color: var(--purple-light);
+        box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.16);
     }
 `;
 
@@ -52,8 +56,8 @@ export const Button = styled.button`
     margin-top: 0.5rem;
     padding: 0.8rem;
     border: none;
-    border-radius: 15px;
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 12px;
+    background: linear-gradient(135deg, var(--purple), var(--pink));
     color: #fff;
     font-weight: 700;
     font-size: 0.95rem;

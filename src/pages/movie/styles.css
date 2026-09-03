@@ -1,23 +1,14 @@
-nav {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding-top: 20px;
-  padding-bottom: 30px;
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+.movie-detail-hero {
+  max-width: 1280px;
+  margin: 2.5rem auto 0;
+  padding: 0 2rem;
 }
-nav h1 {
-  text-align: center;
-  margin: 0;
-}
+.movie-detail-hero h1 { margin: 0; font-size: clamp(1.8rem, 4vw, 2.8rem); }
 
-.container {
-  text-align: center;
-  padding: 2rem;
-}
+.container { max-width: 1120px; margin: 0 auto; text-align: center; padding: 2.5rem 2rem 5rem; }
 
 .buttons-container {
-  margin-top: 2rem;
+  margin-top: 2.5rem;
   display: flex;
   justify-content: center;
   gap: 1rem;
@@ -25,26 +16,30 @@ nav h1 {
 
 .link_button {
   margin-top: 5px;
-  padding: 0.7rem 3rem;
-  border: none;
-  border-radius: 15px;
-  color: #212121;
-  background-color: #ffffff;
-  font-weight: 1000;
-  font-size: 12px;
+  padding: 0.7rem 1.3rem;
+  border: 1px solid rgba(255,255,255,.18);
+  border-radius: 999px;
+  color: #fff;
+  background: rgba(255,255,255,.1);
+  font-weight: 700;
+  font-size: .8rem;
   cursor: pointer;
   transition: all 250ms;
 }
 .link_button:hover {
-  transform: scale(1.1);
-  background-color: #f0f0f0;
+  transform: translateY(-2px);
+  background-color: #fff;
+  color: #171b25;
 }
 
 .img_movie {
-  width: 20%;
-  margin: 0 40%;
-  border-radius: 1rem;
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  display: block;
+  width: min(280px, 72vw);
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  margin: 2rem auto 0;
+  border-radius: 18px;
+  box-shadow: 0 24px 45px rgba(0, 0, 0, 0.45);
 }
 
 .movie-desc {
@@ -55,10 +50,15 @@ nav h1 {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  margin: 2rem 30%;
+  max-width: 760px;
+  margin: 2.5rem auto;
+  padding: 1.5rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 16px;
 }
 .descricao h4 {
-  font-size: 24px;
+  font-size: 1.3rem;
   margin-bottom: 1rem;
 }
 .descricao p {
@@ -95,12 +95,13 @@ nav h1 {
 }
 
 .comments-section {
-  margin: 3rem 20% 4rem;
+  max-width: 760px;
+  margin: 3rem auto 4rem;
   text-align: left;
 }
 
 .comments-section h4 {
-  font-size: 24px;
+  font-size: 1.3rem;
   margin-bottom: 1.2rem;
 }
 
@@ -116,8 +117,8 @@ nav h1 {
   min-height: 90px;
   padding: 0.8rem;
   border-radius: 10px;
-  border: 1px solid #333;
-  background-color: #1c1c1c;
+  border: 1px solid var(--line);
+  background-color: var(--surface-strong);
   color: #fff;
   font-family: inherit;
   font-size: 0.95rem;
@@ -127,9 +128,9 @@ nav h1 {
 .comment-form button {
   align-self: flex-end;
   border: none;
-  border-radius: 15px;
+  border-radius: 10px;
   padding: 0.6rem 2rem;
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: linear-gradient(135deg, var(--purple), var(--pink));
   color: #fff;
   font-weight: 700;
   cursor: pointer;
@@ -152,9 +153,9 @@ nav h1 {
 }
 
 .comment-item {
-  background-color: #1a1a1a;
-  border: 1px solid #2a2a2a;
-  border-radius: 10px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 14px;
   padding: 1rem 1.2rem;
 }
 
@@ -168,4 +169,10 @@ nav h1 {
 
 .comment-empty {
   opacity: 0.7;
+}
+
+@media (max-width: 600px) {
+  .movie-detail-hero { margin-top: 1.5rem; padding: 0 1.25rem; }
+  .container { padding: 1.75rem 1.25rem 4rem; }
+  .descricao { padding: 1.2rem; }
 }
